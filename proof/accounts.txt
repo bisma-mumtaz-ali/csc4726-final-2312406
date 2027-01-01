@@ -1,0 +1,7 @@
+uid=1003(ali406) gid=1006(ali406) groups=1006(ali406),1004(sales406)
+uid=1004(sara406) gid=1007(sara406) groups=1007(sara406),1004(sales406)
+uid=1005(omar406) gid=1008(omar406) groups=1008(omar406),1005(hr406)
+uid=1006(zara406) gid=1009(zara406) groups=1009(zara406),1005(hr406)
+drwx------ 2 root root     4096 Jan  1 20:06 /srv/backups
+drwxrws--- 2 root hr406    4096 Jan  1 20:06 /srv/hr406
+drwxrws--- 2 root sales406 4096 Jan  1 20:06 /srv/sales406
