@@ -1,0 +1,2 @@
+30 2 * * * /home/bisma/csc4726-final-2312406/backup.sh sales406
+30 2 * * * /home/bisma/csc4726-final-2312406/backup.sh hr406
